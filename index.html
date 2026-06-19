@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+
+<meta charset="UTF-8">
+
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:'DotGothic16',sans-serif;
+
+background:transparent;
+
+padding:10px;
+
+}
+
+/* 視窗 */
+
+.window{
+
+width:260px;
+
+background:#FFFDFE;
+
+border:2px solid #D8CCD9;
+
+overflow:hidden;
+
+}
+
+/* Win98標題列 */
+
+.titlebar{
+
+height:28px;
+
+background:#EEE6F1;
+
+border-bottom:1px solid #D8CCD9;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:0 6px;
+
+}
+
+/* 標題 */
+
+.title{
+
+font-size:11px;
+
+color:#7A678D;
+
+letter-spacing:1px;
+
+}
+
+/* 按鈕 */
+
+.controls{
+
+display:flex;
+
+gap:2px;
+
+}
+
+.control{
+
+width:16px;
+height:16px;
+
+background:#FDFDFD;
+
+border-top:1px solid #FFFFFF;
+border-left:1px solid #FFFFFF;
+
+border-right:1px solid #999;
+border-bottom:1px solid #999;
+
+display:flex;
+
+align-items:center;
+justify-content:center;
+
+font-size:8px;
+
+color:#555;
+
+}
+
+/* 內容 */
+
+.content{
+
+padding:12px;
+
+background:#FFFCFD;
+
+}
+
+/* Todo項目 */
+
+.todo{
+
+font-size:11px;
+
+line-height:2;
+
+color:#5E5367;
+
+}
+
+/* 已完成 */
+
+.done{
+
+color:#A89CB3;
+
+text-decoration:line-through;
+
+}
+
+/* 分隔線 */
+
+.divider{
+
+border-top:1px dashed #E6DCE8;
+
+margin:8px 0;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="window">
+
+<div class="titlebar">
+
+<div class="title">
+♡ TO-DO ♡
+</div>
+
+<div class="controls">
+
+<div class="control">─</div>
+
+<div class="control">□</div>
+
+<div class="control">✕</div>
+
+</div>
+
+</div>
+
+<div class="content">
+
+<div class="todo done">
+
+☑ Update Gallery
+
+</div>
+
+<div class="divider"></div>
+
+<div class="todo">
+
+☐ Reply Guestbook
+
+</div>
+
+<div class="divider"></div>
+
+<div class="todo">
+
+☐ Add Blinkies
+
+</div>
+
+<div class="divider"></div>
+
+<div class="todo done">
+
+☑ New Layout
+
+</div>
+
+<div class="divider"></div>
+
+<div class="todo">
+
+☐ Organize Kuromi Collection
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
